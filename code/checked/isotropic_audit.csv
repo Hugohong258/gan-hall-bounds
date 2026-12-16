@@ -1,0 +1,10 @@
+case,field_evaluations,normalized_coefficients_checked,max_discrepancy_ohm,arithmetic
+holes,164,11,0,exact rational
+electrons,164,11,0,exact rational
+mixed_pos,164,11,0,exact rational
+mixed_neg,164,11,0,exact rational
+equal_mobility,164,11,0,exact rational
+compensated_density,164,11,0,exact rational
+zero_hall_slope,164,0,0,exact rational
+fully_balanced,164,0,0,exact rational
+minimax,55,,<1e-70,80-digit decimal

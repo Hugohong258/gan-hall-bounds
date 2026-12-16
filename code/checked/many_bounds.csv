@@ -1,0 +1,6 @@
+aggregate,allowance,k,condition_cap,density_lower_1e13,leaves,depth
+any,nominal,1.300,1.690000,4.77000,17,6
+any,calibrated,1.200,1.440000,4.74000,44,6
+isotropic,calibrated,1.300,1.690000,4.71500,38,6
+isotropic,nominal,1.470,2.160900,4.71610,27,9
+isotropic,nominal,1.525,2.325625,4.60310,27,9

@@ -1,0 +1,3 @@
+case,isotropic_method,p_T,c_T,isotropic_1e13,tensor_1e13
+nominal,two fields with optimized t,4.2,9.0,5.62327200,5.34467669
+calibrated,two fields at t=p,5.4,9.0,5.26724047,5.08423597

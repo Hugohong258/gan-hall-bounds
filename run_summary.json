@@ -1,0 +1,103 @@
+{
+  "study": "gan_r4",
+  "python": "3.12.3",
+  "checks": {
+    "isotropic_exact_evaluations": 1312,
+    "minimum_tensor_error_ohm": [
+      "0.11349192000",
+      "0.11349192471"
+    ],
+    "fixed_1p5_pp_lower": "5.9754347033",
+    "minimum_ratio": [
+      "1.22243468",
+      "1.22243469"
+    ],
+    "spread_percentage_points": [
+      "8.9631520549",
+      "8.9631520550"
+    ],
+    "bar_cut_ratio": [
+      "1.02104277",
+      "1.02104278"
+    ],
+    "bar_ratio": [
+      "1.02927954",
+      "1.02927955"
+    ],
+    "CSV_29pairs_spread_pp_lower": "6.25786974729",
+    "Fig4_expanded_pp_lower": "10.13191419589",
+    "FigS3_expanded_peak_upper": "0.88454888560",
+    "frequency_floor_3K_T": "1000.96408540",
+    "expanded_floor_T": [
+      "983.19",
+      "983.20"
+    ],
+    "triple_lower_3K_ohm": "77.77125475",
+    "mobility_ratio_drop_percent": "14.67456885",
+    "variable_scalars_worst_ohm": "0.73297204",
+    "oxide_10K_common_pp_upper": [
+      "0.199058",
+      "0.101946"
+    ],
+    "journal_four_entries_1e13": "5.608094796",
+    "journal_nominal_minima_1e13": [
+      "5.6492337379",
+      "5.34467669"
+    ],
+    "journal_calibrated_lower_1e13": [
+      "5.28897444",
+      "5.08423597"
+    ],
+    "journal_tensor_threshold_ohm": [
+      "2.9902481",
+      "2.9902483"
+    ],
+    "journal_three_directions_ohm": "111.98880398",
+    "journal_mobility_ratio_bounds": [
+      "0.71343942",
+      "1.00700252"
+    ],
+    "test_grid_floors": 25,
+    "rescored_transfers": 24,
+    "two_field_coupled_ohm": [
+      "13.46603370",
+      "13.17051916"
+    ],
+    "two_field_short_1e13": [
+      "5.62327200",
+      "5.26724047"
+    ],
+    "three_field_enclosure_rows": 704,
+    "three_channel_peak_ohm": {
+      "reference": 0.929831363,
+      "central": 0.999234266,
+      "upper": 0.994667827
+    },
+    "isotropic_aggregate_4p60_condition_enclosure": [
+      "2.325625",
+      "2.368521000"
+    ],
+    "same_bar_raw_rms_ohm": {
+      "carry": 17.59535175783222,
+      "own": 11.739306414253935,
+      "zero": 71.4538080541546,
+      "interpolate": 8.491170810294713
+    },
+    "same_bar_four_traces_peak_ohm": [
+      "30.7329331",
+      "30.7329332"
+    ],
+    "GaN_free_shape_ohm": [
+      "0.5432514",
+      "0.3396936",
+      "0.0976222",
+      "0.1069146"
+    ],
+    "journal_primary_rms_ohm": [
+      "2.18987470458744",
+      "3.377951364604961"
+    ],
+    "paired_refits": 510,
+    "nearest_plotted_pair": "Fig. 2(c), 10 K, both preprocessing choices. No file ID inferred."
+  }
+}
